@@ -1,0 +1,2 @@
+Hi from the parent process!
+Hi from the child process!

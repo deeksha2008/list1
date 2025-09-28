@@ -1,0 +1,3 @@
+Written using dup()
+Written using dup2()
+Written using fcntl()
